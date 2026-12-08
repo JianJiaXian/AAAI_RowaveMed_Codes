@@ -1,0 +1,8 @@
+torch>=2.0
+torchvision>=0.15
+numpy>=1.23
+Pillow>=9.0
+PyYAML>=6.0
+scipy>=1.9                          # HD95 and significance tests
+# Only for the ImageNet-pretrained reference models (SegFormer-B2, EfficientNet-B4 U-Net):
+segmentation-models-pytorch>=0.4.0   # tested with 0.5.0

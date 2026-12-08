@@ -1,0 +1,39 @@
+# RoWaveMed -- PH2 (dermoscopy)
+seed: 42
+
+dataset:
+  name: ph2
+  root: data/PH2
+  image_dir: data/PH2/images
+  mask_dir: data/PH2/masks
+  image_size: 256
+  split_seed: 42
+  prompt: "segment the skin lesion region"
+
+train:
+  epochs: 80            # from-scratch models; overridden by --epochs
+  batch_size: 16
+  lr: 0.0003            # overridden by --lr
+  weight_decay: 0.0001
+  amp: true
+  num_workers: 4
+  loss: dice_bce
+
+# Defaults shared by all models. The exact per-experiment settings are passed
+# with --overrides (see scripts/reproduce.py), so nothing here needs editing.
+model:
+  base_channels: 32
+  rotation_angles: [0, 90, 180, 270]
+  orientation_fusion: mean
+  use_rotation_stem: true
+  use_wavelet: true
+  wavelet_high_freq_branch: true
+  prompt_fusion: low_freq
+  prompt_dim: 64
+  vocab_size: 256
+  use_equivariant_stem: true
+  equivariant_pool: max
+  prompt_band_gating: true
+  wavelet_levels: 2
+  use_ring_ssm: true
+  num_rings: 6

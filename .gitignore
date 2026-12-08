@@ -1,0 +1,6 @@
+outputs/
+data/*/
+!data/README.md
+__pycache__/
+*.pyc
+*.pth
