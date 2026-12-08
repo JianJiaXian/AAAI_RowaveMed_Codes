@@ -37,8 +37,8 @@ data/README.md                how to download and arrange the five datasets
 ## Installation
 
 ```bash
-git clone https://github.com/JianJiaXian/AAAI_RowavedMed_Codes.git
-cd AAAI_RowavedMed_Codes
+git clone https://github.com/JianJiaXian/AAAI_RowaveMed_Codes.git
+cd AAAI_RowaveMed_Codes
 pip install -r requirements.txt
 ```
 
